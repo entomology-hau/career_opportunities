@@ -420,7 +420,7 @@
       "courses": [
         "entomology"
       ],
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "beewalk-volunteer",
@@ -1733,7 +1733,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Crop protection & IPM"
       ],
@@ -1775,7 +1775,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1817,7 +1817,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1859,7 +1859,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1884,7 +1884,7 @@
       "title": "EntoBites writing opportunity",
       "url": "https://entobites.blog/write-for-us",
       "organisation": "EntoBites",
-      "location": "online Bringing you science, one buzz at a time Interested in science communication? Join us! We are EntoBites, a team of entomology researchers passionate about communicating insect science. As part of the ScienceBites collective, we write articles on cutting-edge research within entomology, making it accessible to broad audiences. You can explore our fellow sites at sciencebites.org . We’re looking for authors passionate about storytelling and entomology. We publish short articles (around 800 words) on recent research papers, covering all aspects of insect science, from ecology to physiology. Articles on non-insect terrestrial arthropods, such as spiders, are also welcome. Share your insights and help us inspire curiosity about the incredible world of insects! Find us on X, Instagram and Bluesky @EntoBitesComms or email entobites1@gmail.com to find out more",
+      "location": "online Bringing you science, one buzz at a time Interested in science communication? Join us! We are EntoBites, a team of entomology researchers passionate about communicating insect science. As part of the ScienceBites collective, we write articles on cutting-edge research within entomology, making it accessible to broad audiences. You can explore our fellow sites at sciencebites.org. We’re looking for authors passionate about storytelling and entomology. We publish short articles (around 800 words) on recent research papers, covering all aspects of insect science, from ecology to physiology. Articles on non-insect terrestrial arthropods, such as spiders, are also welcome. Share your insights and help us inspire curiosity about the incredible world of insects! Find us on X, Instagram and Bluesky @EntoBitesComms or email entobites1@gmail.com to find out more",
       "country": "Not supplied",
       "workplace": "Workplace not supplied",
       "funding": "Not supplied",
@@ -1901,7 +1901,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour",
         "Ecology & conservation"
@@ -1948,7 +1948,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1990,7 +1990,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -4820,7 +4820,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -6166,7 +6166,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7092,7 +7092,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7654,7 +7654,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -8304,7 +8304,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Monitoring & environmental risk"
       ],
@@ -8609,7 +8609,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -9069,7 +9069,7 @@
     },
     {
       "id": "auto-1d32927d128c02b5",
-      "title": "Nature Inspired Acoustic Sensors & Devices",
+      "title": "Nature Inspired Acoustic Sensors &amp; Devices",
       "url": "https://www.findaphd.com/phds/project/nature-inspired-acoustic-sensors-and-devices?p200067=",
       "organisation": "University of Strathclyde",
       "location": "Strathclyde, Scotland, UK",
@@ -9089,7 +9089,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9778,7 +9778,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -9864,7 +9864,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9879,11 +9879,11 @@
       "provenance": [
         "https://www.jobs.ac.uk/job/DTO025/research-associate-research-assistant"
       ],
-      "deadline": "2027-01-03",
-      "deadlineAt": "2027-01-04T00:00:00+00:00",
+      "deadline": "2027-03-01",
+      "deadlineAt": "2027-03-02T00:00:00+00:00",
       "deadlineTimezone": "Europe/London",
-      "deadlineLabel": "2027-01-03 · source date; confirm closing time",
-      "dateBasis": "deadline is 03/01/27"
+      "deadlineLabel": "2027-03-01 · source date; confirm closing time",
+      "dateBasis": "deadline is 01/03/27"
     },
     {
       "id": "auto-3d32f8e78ab8ea6a",
@@ -9907,7 +9907,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9922,11 +9922,11 @@
       "provenance": [
         "https://jobs.leeds.ac.uk/vacancy.aspx?ref=FBSBY1219"
       ],
-      "deadline": "2027-01-03",
-      "deadlineAt": "2027-01-04T00:00:00+00:00",
+      "deadline": "2027-03-01",
+      "deadlineAt": "2027-03-02T00:00:00+00:00",
       "deadlineTimezone": "Europe/London",
-      "deadlineLabel": "2027-01-03 · source date; confirm closing time",
-      "dateBasis": "deadline is 03/01/27"
+      "deadlineLabel": "2027-03-01 · source date; confirm closing time",
+      "dateBasis": "deadline is 01/03/27"
     },
     {
       "id": "auto-0ffed2558a14fb79",
@@ -9950,7 +9950,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -10641,7 +10641,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Crop protection & IPM"
       ],
@@ -10684,7 +10684,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -10728,7 +10728,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -10773,7 +10773,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11036,7 +11036,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation",
         "Monitoring & environmental risk"
@@ -11126,7 +11126,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11169,7 +11169,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Monitoring & environmental risk"
       ],
@@ -11211,7 +11211,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11254,7 +11254,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation",
         "Monitoring & environmental risk"
@@ -11299,7 +11299,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11342,7 +11342,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11385,7 +11385,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11428,7 +11428,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11472,7 +11472,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11515,7 +11515,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11558,7 +11558,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11601,7 +11601,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11644,7 +11644,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11687,7 +11687,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11730,7 +11730,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11773,7 +11773,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11817,7 +11817,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11861,7 +11861,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11905,7 +11905,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11950,7 +11950,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11995,7 +11995,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "subjects": [
         "Ecology & conservation"
       ],
