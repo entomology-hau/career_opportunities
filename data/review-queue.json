@@ -169,7 +169,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -182,7 +182,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -195,7 +195,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-21T09:15:39.461514+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-30",
       "reviewAgeDays": 68
     },
@@ -247,7 +247,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -260,7 +260,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -273,7 +273,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -299,7 +299,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -312,7 +312,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -325,7 +325,7 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "reviewAgeDays": 69
     },
@@ -338,7 +338,7 @@
       "reason": "The automated link check could not reach this advert. Check it manually before updating its status.",
       "reviewStatus": "pending",
       "detectedAt": "2026-09-30T15:41:29.445176+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "evidence": "HTTP Error 404: Not Found"
     },
@@ -416,7 +416,7 @@
       "reason": "The automated link check could not reach this advert. Check it manually before updating its status.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-28T11:23:42.704433+00:00",
-      "lastSeen": "2026-12-07T10:00:16.818508+00:00",
+      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
       "lastChecked": "2026-09-29",
       "evidence": "HTTP Error 404: Not Found"
     },
