@@ -99,10 +99,24 @@
       "reason": "Visible advert content changed; check relevance, eligibility, deadline and whether it remains open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-01T11:22:26.470549+00:00",
-      "lastSeen": "2026-12-07T09:54:08.617427+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "previousHash": "ee6dd9fcd5846df50996dc3bccdc776e046abd8a73118d4bae5f9e9f96cbd654",
-      "currentHash": "7723c8e2b0e445d88617b0c28e38a9d4e82ae36c35cef92e4e19d5656ba4bb7a"
+      "previousHash": "7723c8e2b0e445d88617b0c28e38a9d4e82ae36c35cef92e4e19d5656ba4bb7a",
+      "currentHash": "85fd4a8e81f889a553b76854311099670091cbb7187bdedd2090585242dd00b4"
+    },
+    {
+      "taskKey": "morepeople-horticulture-ipm-advisor-2026:changed",
+      "id": "morepeople-horticulture-ipm-advisor-2026",
+      "kind": "changed",
+      "title": "Horticulture Technical Sales Advisor",
+      "url": "https://www.morepeople.co.uk/job/horticulture-technical-sales-advisor-sw21813-1789118466",
+      "reason": "Visible advert content changed; check relevance, eligibility, deadline and whether it remains open.",
+      "reviewStatus": "pending",
+      "detectedAt": "2026-12-08T16:48:29.682952+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
+      "lastChecked": "2026-09-29",
+      "previousHash": "7dbfe9b01e5cc66b4d28c16ae0cd98982edd0f1141590a9ccb79701366de3e22",
+      "currentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "taskKey": "lincoln-pest-networks-2026:changed",
@@ -169,9 +183,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "beewalk-volunteer:stale",
@@ -182,9 +196,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "tcv-biodiversity-action-volunteer-officer-2026:stale",
@@ -195,9 +209,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-21T09:15:39.461514+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-30",
-      "reviewAgeDays": 68
+      "reviewAgeDays": 69
     },
     {
       "taskKey": "crg-mountain-lakes-edna-2027:stale",
@@ -247,9 +261,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "morepeople-horticulture-ipm-advisor-2026:stale",
@@ -260,9 +274,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "monteverde-insect-internship:stale",
@@ -273,9 +287,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "hutton-peatlands-pollinators-2026:stale",
@@ -299,9 +313,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "wildfish-smartrivers-analysts:stale",
@@ -312,9 +326,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "ukbms-wider-countryside-volunteer:stale",
@@ -325,9 +339,9 @@
       "reason": "Editorial review is at least 21 days old; confirm that the advert is still open.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-20T10:07:45.757492+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
-      "reviewAgeDays": 69
+      "reviewAgeDays": 70
     },
     {
       "taskKey": "pepsico-agricultural-science-technician-2026:unreachable",
@@ -338,7 +352,7 @@
       "reason": "The automated link check could not reach this advert. Check it manually before updating its status.",
       "reviewStatus": "pending",
       "detectedAt": "2026-09-30T15:41:29.445176+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
       "evidence": "HTTP Error 404: Not Found"
     },
@@ -416,7 +430,7 @@
       "reason": "The automated link check could not reach this advert. Check it manually before updating its status.",
       "reviewStatus": "pending",
       "detectedAt": "2026-10-28T11:23:42.704433+00:00",
-      "lastSeen": "2026-12-07T17:07:23.362834+00:00",
+      "lastSeen": "2026-12-08T16:48:29.682952+00:00",
       "lastChecked": "2026-09-29",
       "evidence": "HTTP Error 404: Not Found"
     },
