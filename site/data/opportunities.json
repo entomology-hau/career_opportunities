@@ -420,7 +420,7 @@
       "courses": [
         "entomology"
       ],
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "beewalk-volunteer",
@@ -1733,7 +1733,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Crop protection & IPM"
       ],
@@ -1817,7 +1817,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1859,7 +1859,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -1901,7 +1901,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour",
         "Ecology & conservation"
@@ -1948,7 +1948,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -4820,7 +4820,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -5604,7 +5604,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Pollination & beneficial insects"
       ],
@@ -5648,7 +5648,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -6254,7 +6254,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour",
         "Taxonomy & biodiversity recording"
@@ -6299,7 +6299,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-21",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7092,7 +7092,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7827,7 +7827,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7870,7 +7870,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -7913,7 +7913,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Vectors & veterinary entomology"
       ],
@@ -7956,7 +7956,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -8042,7 +8042,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -8057,11 +8057,11 @@
       "provenance": [
         "https://iapetus.ac.uk/studentships/bizarre-love-triangle-the-interaction-between-sex-parasites-and-predators-in-an-aposematic-insect"
       ],
-      "deadline": "2027-01-04",
-      "deadlineAt": "2027-01-05T00:00:00+00:00",
+      "deadline": "2027-04-01",
+      "deadlineAt": "2027-04-02T00:00:00+01:00",
       "deadlineTimezone": "Europe/London",
-      "deadlineLabel": "2027-01-04 · source date; confirm closing time",
-      "dateBasis": "deadline is 04/01/27"
+      "deadlineLabel": "2027-04-01 · source date; confirm closing time",
+      "dateBasis": "deadline is 01/04/27"
     },
     {
       "id": "auto-2109bf97df11452c",
@@ -9089,7 +9089,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9864,7 +9864,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9907,7 +9907,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -9950,7 +9950,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -10641,7 +10641,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Crop protection & IPM"
       ],
@@ -10773,7 +10773,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11036,7 +11036,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation",
         "Monitoring & environmental risk"
@@ -11126,7 +11126,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11299,7 +11299,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11385,7 +11385,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11472,7 +11472,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11515,7 +11515,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11730,7 +11730,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11773,7 +11773,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11817,7 +11817,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -11861,7 +11861,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12081,7 +12081,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12169,7 +12169,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12212,7 +12212,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation",
         "Taxonomy & biodiversity recording",
@@ -12260,7 +12260,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12303,7 +12303,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12346,7 +12346,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12389,7 +12389,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12432,7 +12432,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12478,7 +12478,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12522,7 +12522,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12566,7 +12566,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12609,7 +12609,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12652,7 +12652,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -12694,7 +12694,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -12736,7 +12736,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12779,7 +12779,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -12822,7 +12822,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour",
         "Crop protection & IPM"
@@ -12866,7 +12866,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -12909,7 +12909,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation",
         "Monitoring & environmental risk"
@@ -12956,7 +12956,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -12999,7 +12999,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Insect biology & behaviour"
       ],
@@ -13041,7 +13041,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13071,7 +13071,7 @@
       "country": "Not supplied",
       "workplace": "Workplace not supplied",
       "funding": "Not supplied",
-      "compensation": "£26,288 - £27,999 pa, pro rata",
+      "compensation": "£26,288 - £27,999 pa pro rata",
       "eligibility": "Check original advert for eligibility",
       "careerLevel": "Not supplied",
       "type": "job",
@@ -13084,7 +13084,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13127,7 +13127,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13170,7 +13170,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13213,7 +13213,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13258,7 +13258,7 @@
       "reviewStatus": "automatic",
       "lastChecked": null,
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "subjects": [
         "Ecology & conservation"
       ],
@@ -13273,6 +13273,183 @@
       "status": "open-no-deadline",
       "provenance": [
         "https://environmentjob.co.uk/jobs/112587-ecologist-peatland"
+      ],
+      "deadline": null,
+      "deadlineAt": null,
+      "deadlineLabel": "Closing date not supplied",
+      "dateBasis": "No closing date supplied by the source listing."
+    },
+    {
+      "id": "auto-fd898215222d5cd8",
+      "title": "Plant Health Undergraduate Studentships &#8211; application to host a student",
+      "url": "https://www.rsb.org.uk/get-involved/grants/plant-health-ug-studentships",
+      "organisation": "Royal Society of Biology",
+      "location": "UK",
+      "country": "United Kingdom",
+      "workplace": "Workplace not supplied",
+      "funding": "Not supplied",
+      "compensation": "Not supplied",
+      "eligibility": "Check original advert for eligibility",
+      "careerLevel": "Not supplied",
+      "type": "phd",
+      "classificationInferred": true,
+      "summary": "Automatically collected from Royal Entomological Society. Matched: Plant Health. See the original advert for full details.",
+      "fitReason": "Source terms connect this advert to Crop protection & IPM.",
+      "source": "Royal Entomological Society",
+      "sourceId": "res-jobs",
+      "sourceUrl": "https://www.royensoc.co.uk/membership-and-community/careers-and-opportunities/job-opportunities/",
+      "reviewStatus": "automatic",
+      "lastChecked": null,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "subjects": [
+        "Crop protection & IPM"
+      ],
+      "courses": [
+        "ipm"
+      ],
+      "tags": [
+        "Plant Health"
+      ],
+      "relevanceTier": "Core subject",
+      "status": "open-no-deadline",
+      "provenance": [
+        "https://www.rsb.org.uk/get-involved/grants/plant-health-ug-studentships"
+      ],
+      "deadline": null,
+      "deadlineAt": null,
+      "deadlineLabel": "Closing date not supplied",
+      "dateBasis": "No closing date supplied by the source listing."
+    },
+    {
+      "id": "auto-a80d076f28472c08",
+      "title": "Ecologist (Urban Nature Recovery)",
+      "url": "https://environmentjob.co.uk/jobs/112599-ecologist-urban-nature-recovery",
+      "organisation": "Birmingham and Black Country Wildlife Trust",
+      "location": "Birmingham, with travel across Birmingham and the Black Country",
+      "country": "Not supplied",
+      "workplace": "Workplace not supplied",
+      "funding": "Not supplied",
+      "compensation": "£26,347 - £27,927 pa",
+      "eligibility": "Check original advert for eligibility",
+      "careerLevel": "Not supplied",
+      "type": "job",
+      "classificationInferred": true,
+      "summary": "Automatically collected from environmentjob · paid jobs. Matched: Ecologist, Nature Recovery. See the original advert for full details.",
+      "fitReason": "Source terms connect this advert to Ecology & conservation.",
+      "source": "environmentjob · paid jobs",
+      "sourceId": "environmentjob",
+      "sourceUrl": "https://environmentjob.co.uk/",
+      "reviewStatus": "automatic",
+      "lastChecked": null,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "subjects": [
+        "Ecology & conservation"
+      ],
+      "courses": [
+        "biological-recording",
+        "entomology"
+      ],
+      "tags": [
+        "Ecologist",
+        "Nature Recovery"
+      ],
+      "relevanceTier": "Related field",
+      "status": "open-no-deadline",
+      "provenance": [
+        "https://environmentjob.co.uk/jobs/112599-ecologist-urban-nature-recovery"
+      ],
+      "deadline": null,
+      "deadlineAt": null,
+      "deadlineLabel": "Closing date not supplied",
+      "dateBasis": "No closing date supplied by the source listing."
+    },
+    {
+      "id": "auto-c359b075a8d69657",
+      "title": "Assistant Ecologist",
+      "url": "https://environmentjob.co.uk/jobs/112593-assistant-ecologist",
+      "organisation": "Cheshire Wildlife Trust",
+      "location": "Malpas, Cheshire",
+      "country": "Not supplied",
+      "workplace": "Workplace not supplied",
+      "funding": "Not supplied",
+      "compensation": "£25,186 - £26,322 pa",
+      "eligibility": "Check original advert for eligibility",
+      "careerLevel": "Not supplied",
+      "type": "job",
+      "classificationInferred": true,
+      "summary": "Automatically collected from environmentjob · paid jobs. Matched: Ecologist, Ecology, Assistant Ecologist, Nature Recovery. See the original advert for full details.",
+      "fitReason": "Source terms connect this advert to Ecology & conservation.",
+      "source": "environmentjob · paid jobs",
+      "sourceId": "environmentjob",
+      "sourceUrl": "https://environmentjob.co.uk/",
+      "reviewStatus": "automatic",
+      "lastChecked": null,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "subjects": [
+        "Ecology & conservation"
+      ],
+      "courses": [
+        "biological-recording",
+        "entomology"
+      ],
+      "tags": [
+        "Ecologist",
+        "Ecology",
+        "Assistant Ecologist",
+        "Nature Recovery"
+      ],
+      "relevanceTier": "Related field",
+      "status": "open-no-deadline",
+      "provenance": [
+        "https://environmentjob.co.uk/jobs/112593-assistant-ecologist"
+      ],
+      "deadline": null,
+      "deadlineAt": null,
+      "deadlineLabel": "Closing date not supplied",
+      "dateBasis": "No closing date supplied by the source listing."
+    },
+    {
+      "id": "auto-1f321a1dbe219eb5",
+      "title": "Senior / Principal Aquatic Ecologist",
+      "url": "https://environmentjob.co.uk/jobs/112485-senior-principal-aquatic-ecologist",
+      "organisation": "FiveRivers Environmental Contracting Limited",
+      "location": "Codford, Wiltshire, Up to",
+      "country": "Not supplied",
+      "workplace": "Workplace not supplied",
+      "funding": "Not supplied",
+      "compensation": "£55,000, depending on experience",
+      "eligibility": "Check original advert for eligibility",
+      "careerLevel": "Not supplied",
+      "type": "job",
+      "classificationInferred": true,
+      "summary": "Automatically collected from environmentjob · paid jobs. Matched: Ecologist, ecology, biodiversity. See the original advert for full details.",
+      "fitReason": "Source terms connect this advert to Ecology & conservation.",
+      "source": "environmentjob · paid jobs",
+      "sourceId": "environmentjob",
+      "sourceUrl": "https://environmentjob.co.uk/",
+      "reviewStatus": "automatic",
+      "lastChecked": null,
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "subjects": [
+        "Ecology & conservation"
+      ],
+      "courses": [
+        "biological-recording",
+        "entomology"
+      ],
+      "tags": [
+        "Ecologist",
+        "ecology",
+        "biodiversity"
+      ],
+      "relevanceTier": "Related field",
+      "status": "open-no-deadline",
+      "provenance": [
+        "https://environmentjob.co.uk/jobs/112485-senior-principal-aquatic-ecologist"
       ],
       "deadline": null,
       "deadlineAt": null,
